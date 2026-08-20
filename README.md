@@ -1,16 +1,13 @@
-## Hi there 👋
-
-<!--
-**jornblaedelgarbosa/jornblaedelgarbosa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```bash
+$ ls -lha 
+total 4K
+drwxr-xr-x 1 jorn jorn  18 Aug 21 13:38 .
+drwxr-xr-x 1 jorn jorn 154 Aug 21 13:38 ..
+-rw-r--r-- 1 jorn jorn  39 Aug 21 02:50 purge.sql
+lrwxrwxrwx 1 jorn jorn  33 Aug 21 13:38 https://github.com/jornblaedelgarbosa -> https://sr.ht/~jornblaedelgarbosa
+$ cat purge.sql 
+TRUNCATE TABLE Repositories RESTART IDENTITY CASCADE;
+$ psql -U jornblaedelgarbosa -d github -f purge.sql
+TRUNCATE TABLE
+$ exit
+```
